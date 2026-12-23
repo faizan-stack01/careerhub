@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Career Hub</title>
+  <style>
+    :root { --bg: #f3f6fb; --text: #14233b; --accent: #1f5eff; --line: #c9d4ea; color-scheme: light; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #101a2c; --text: #e8eefb; --accent: #8fb0ff; --line: #31415f; color-scheme: dark; }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 40px 24px;
+    }
+    main { max-width: 640px; margin: 0 auto; }
+    a { color: var(--accent); font-weight: 600; }
+    a:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
+    h1 { font-size: clamp(2.25rem, 8vw, 3.5rem); line-height: 1.2; margin: 24px 0; }
+    article { border-top: 1px solid var(--line); padding: 20px 0; }
+    h2 { font-size: 1.35rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <a href="career-hub.html">Back to Career Hub</a>
+    <h1>Projects</h1>
+
+    <article>
+      <h2>Personal Portfolio Website</h2>
+      <p>A responsive website that presents your skills, work and contact details. Built with HTML and CSS.</p>
+    </article>
+
+    <article>
+      <h2>To-Do List App</h2>
+      <p>Add, complete and remove daily tasks. Built with HTML, CSS and JavaScript.</p>
+    </article>
+
+    <article>
+      <h2>Student Record System</h2>
+      <p>Save, view and update student records. Built with PHP and MySQL.</p>
+    </article>
+  </main>
+</body>
+</html>
