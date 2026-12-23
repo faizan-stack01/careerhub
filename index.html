@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Hub</title>
+  <style>
+    :root { --bg: #f3f6fb; --text: #14233b; --accent: #1f5eff; --on-accent: #ffffff; color-scheme: light; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #101a2c; --text: #e8eefb; --accent: #8fb0ff; --on-accent: #0c1630; color-scheme: dark; }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 24px;
+    }
+    main { max-width: 640px; width: 100%; margin: 0 auto; }
+    h1 { font-size: clamp(2.5rem, 9vw, 4.5rem); line-height: 1.1; }
+    p { font-size: 1.15rem; line-height: 1.6; margin: 16px 0 32px; }
+    a {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--on-accent);
+      padding: 14px 28px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    a:hover { text-decoration: underline; }
+    a:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Career Hub</h1>
+    <p>Explore projects, build your skills and take the next step in your career.</p>
+    <a href="project.html">View projects</a>
+  </main>
+</body>
+</html>
